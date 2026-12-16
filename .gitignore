@@ -1,8 +1,4 @@
 .DS_Store
-.env
-.env.production
-.env.staging
-.vscode/
 node_modules/
 minio/
 npm-debug.log
@@ -32,3 +28,4 @@ coverage
 /blob-report/
 /playwright/.cache/
 /playwright/.auth/
+config.bat
